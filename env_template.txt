@@ -1,0 +1,61 @@
+# MetaTrader 5 Credentials Template
+# Copy this content to a file named ".env" in the project root
+# Replace the placeholder values with your actual credentials
+# Values in .env file override the CONFIG section in main.py
+
+# ============================================================================
+# MT5 CONNECTION SETTINGS (REQUIRED)
+# ============================================================================
+MT5_LOGIN=your_account_number
+MT5_PASSWORD=your_password
+MT5_SERVER=your_server_name
+MT5_PATH=
+
+# ============================================================================
+# TRADING CONFIGURATION (Optional - can also be changed in main.py CONFIG section)
+# ============================================================================
+
+# Trading Symbol (e.g., EURUSD, GBPUSD, USDJPY, XAUUSD)
+TRADING_SYMBOL=EURUSD
+
+# Timeframe in minutes (1=M1, 5=M5, 15=M15, 30=M30, 60=H1, 240=H4, 1440=D1)
+TIMEFRAME=5
+
+# Risk Management
+RISK_PERCENT=0.5
+RISK_REWARD_RATIO=1.5
+MAX_POSITIONS=1  # Set to 1 for one trade at a time
+
+# CCI Strategy Parameters
+CCI_SLOW_PERIOD=50
+CCI_FAST_PERIOD=4
+ENVELOPE_PERIOD=16
+ENVELOPE_DEVIATION=0.1
+
+# Trading Loop Settings (seconds between market checks)
+# Bot checks for trades every 10 seconds
+CHECK_INTERVAL=10
+
+# Trend Detection Threshold (CCI-slow threshold for trend detection)
+TREND_THRESHOLD=5.0
+
+# Entry Signal Thresholds
+CCI_FAST_ENTRY_LOW=-50
+CCI_FAST_ENTRY_HIGH=50
+
+# ============================================================================
+# DATA DOWNLOADER CONFIGURATION (Optional - for data.py)
+# ============================================================================
+
+# Symbols to download (comma-separated, or leave empty to use CONFIG in data.py)
+# DATA_SYMBOLS=EURUSD,GBPUSD,USDJPY
+
+# Timeframe for data download (minutes: 1=M1, 5=M5, 15=M15, 30=M30, 60=H1, 240=H4, 1440=D1)
+# DATA_TIMEFRAME=5
+
+# Number of candles to download per symbol
+# DATA_CANDLE_COUNT=1000
+
+# Output directory for CSV files
+# DATA_OUTPUT_DIR=data
+
